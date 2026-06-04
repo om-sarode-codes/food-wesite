@@ -1,0 +1,37 @@
+[
+    {
+        "id":1,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"sandwich.png"
+    },
+    
+    {
+        "id":2,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"sandwich.png"
+    },
+    
+    {
+        "id":3,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"sandwich.png"
+    },
+    
+    {
+        "id":4,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"sandwich.png"
+    },
+
+    
+    {
+        "id":5,
+        "name":"Double Beef Burger",
+        "price":"$200",
+        "image":"sandwich.png"
+    }
+]
